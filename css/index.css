@@ -38,6 +38,20 @@ body {
   padding-bottom: 3rem;
 }
 
+.teaser .subtitle {
+  font-size: calc(1.25rem - 2pt);
+}
+
+.abstract-figure {
+  margin: 0 0 1.75rem;
+}
+
+.abstract-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
 .teaser {
   font-family: 'Google Sans', 'Noto Sans', sans-serif;
 }

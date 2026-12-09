@@ -61,7 +61,7 @@
             </div>
 
             <div class="is-size-5 publication-authors">
-              <a href="https://www.ieeeismar.net/2026/" target="_blank" rel="noopener">ISMAR'26</a>
+              <a href="https://www.ieeeismar.net/2026/" target="_blank" rel="noopener">IEEE Transactions on Visualization and Computer Graphics (TVCG/ISMAR 2026)</a>
             </div>
 
             <div class="column has-text-centered">
@@ -99,7 +99,7 @@
     <div class="container is-max-desktop">
       <div class="hero-body">
         <h2 class="subtitle has-text-centered placeholder-text">
-          UniScale — a gaze-pinch XR scaling system that frees the dominant hand, tested across six techniques and two clutching conditions.
+          UniScale — a gaze-pinch XR scaling system that frees the dominant hand, across six techniques and two clutching conditions.
         </h2>
         <div class="columns is-centered">
           <div class="column is-10">
@@ -117,6 +117,9 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
+          <figure class="abstract-figure">
+            <img src="./src/abstract.png" alt="Bimanual scaling with the dominant hand occupied, compared with UniScale leaving the dominant hand free.">
+          </figure>
           <h2 class="title is-3">Abstract</h2>
           <div class="content has-text-justified">
             <p class="placeholder-text">Object scaling serves as a fundamental spatial manipulation that enables complex and productive tasks in XR environments. This paper investigates unimanual scaling techniques for XR using gaze and hand interactions. We propose UniScale, a set of unimanual alternatives to the standard bimanual pinch, allowing users to scale objects while preserving hand availability for concurrent spatial manipulations. We design five distinct mapping strategies based on physical metaphors, exploring unimanual control that varies depth, angle, micro-gestures, and finger-distance input. We then compare these techniques against a standard bimanual baseline, in which users adjust the inter-hand distance via a bimanual pinch gesture. In a user study, we evaluate their effectiveness in a 3D object scaling task under both clutching and clutching-free conditions. The results indicate that while bimanual scaling relies on clutching for stable control, unimanual techniques excel in clutching-free conditions, significantly reducing physical hand movement. From the results, we derive valuable design implications for developing efficient 3D multimodal interactions in XR.</p>
@@ -256,52 +259,16 @@
     </div>
   </section>
 
-  <!-- Resources -->
-  <section class="section">
-    <div class="container is-max-desktop">
-      <div class="has-text-centered mb-4">
-        <h3 class="is-size-6 mb-1">Resources</h3>
-        <h2 class="title is-3">Explore more on UniScale</h2>
-      </div>
-
-      <div class="columns is-multiline">
-        <div class="column is-half">
-          <a href="#" class="pill-button is-disabled">
-            <span class="icon"><i class="fas fa-arrow-circle-right"></i></span>
-            <span>Code</span>
-          </a>
-        </div>
-        <div class="column is-half">
-          <a href="#" class="pill-button is-disabled">
-            <span class="icon"><i class="fas fa-arrow-circle-right"></i></span>
-            <span>Model Weights</span>
-          </a>
-        </div>
-        <div class="column is-half">
-          <a href="#" class="pill-button is-disabled">
-            <span class="icon"><i class="fas fa-arrow-circle-right"></i></span>
-            <span>Dataset</span>
-          </a>
-        </div>
-        <div class="column is-half">
-          <a href="#" class="pill-button is-disabled">
-            <span class="icon"><i class="fas fa-arrow-circle-right"></i></span>
-            <span>Video Teaser</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- BibTeX -->
   <section class="section hero is-small" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{uniscale,
-  author    = {},
-  title     = {},
-  year      = {},
-  booktitle = {},
+      <pre><code>@article{mheen2026uniscale,
+  title={UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+ Pinch-based Scaling Interaction},
+  author={Mheen, Kyoungwhan and Kim, Jinwook and Yoon, Sang Ho},
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  year={2026},
+  publisher={IEEE}
 }</code></pre>
     </div>
   </section>
