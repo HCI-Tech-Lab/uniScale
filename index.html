@@ -22,7 +22,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -147,38 +147,10 @@
           <p class="placeholder-text">Six gaze+pinch scaling techniques shown across Initial State → Mode Activation → Scale Manipulation → Confirmation, categorized into Pinch-based (uniDepth, uniAngle), Micro Gesture (uniMicro), Finger-based (uniSemi, biSemi), and Bimanual baseline (biDistance), with clutching and clutch-free conditions indicated.</p>
         </div>
 
-        <div class="method-carousel" id="method-carousel">
-          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous method">
-            <i class="fas fa-chevron-left"></i>
-          </button>
-
-          <div class="carousel-main">
-            <div class="carousel-viewport">
-              <div class="carousel-track">
-                <div class="carousel-slide is-active">
-                  <img src="./src/Method01.png" alt="UniScale Method 01" class="has-shadow">
-                </div>
-                <div class="carousel-slide">
-                  <img src="./src/Method02.png" alt="UniScale Method 02" class="has-shadow">
-                </div>
-                <div class="carousel-slide">
-                  <img src="./src/Method03.png" alt="UniScale Method 03" class="has-shadow">
-                </div>
-                <div class="carousel-slide">
-                  <img src="./src/Method04.png" alt="UniScale Method 04" class="has-shadow">
-                </div>
-              </div>
-            </div>
-            <div class="carousel-indicator">
-              <span class="carousel-counter"><span class="carousel-counter-current">1</span> / 4</span>
-            </div>
-          </div>
-
-          <button class="carousel-btn carousel-next" type="button" aria-label="Next method">
-            <i class="fas fa-chevron-right"></i>
-          </button>
-        </div>
       </div>
+    </div>
+    <div class="method-figure-wrap">
+      <div class="method-figure" id="method-figure"></div>
     </div>
   </section>
 
@@ -291,6 +263,7 @@
     </div>
   </footer>
 
+  <script src="./js/method-overview.js"></script>
   <script>
     (function () {
       document.querySelectorAll('.method-carousel').forEach(function (carousel) {
