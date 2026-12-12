@@ -19,6 +19,20 @@
   <meta name="keywords" content="">
 
   <title>UniScale</title>
+  <!-- HCI Tech Lab · Google Analytics 4 -->
+  <script>
+    if (location.hostname === 'uniscale.hcitech.org') {
+      const measurementId = 'G-L11CDKTS4E';
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', measurementId, { page_title: document.title });
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+      document.head.appendChild(tag);
+    }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
