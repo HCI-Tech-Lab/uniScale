@@ -2,24 +2,90 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <title>UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction</title>
+  <link rel="canonical" href="https://uniscale.hcitech.org/">
+  <meta name="description" content="UniScale compares one-handed gesture mappings for resizing virtual objects with gaze and pinch input in extended reality.">
+  <meta name="author" content="Kyoungwhan Mheen, Jinwook Kim, Sang Ho Yoon">
+  <meta name="citation_title" content="UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction">
+  <meta name="citation_author" content="Mheen, Kyoungwhan">
+  <meta name="citation_author" content="Kim, Jinwook">
+  <meta name="citation_author" content="Yoon, Sang Ho">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_journal_title" content="IEEE Transactions on Visualization and Computer Graphics">
+  <meta name="citation_doi" content="10.1109/tvcg.2026.3747456">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction">
+  <meta property="og:url" content="https://uniscale.hcitech.org/">
+  <meta property="og:site_name" content="HCI Tech Lab">
+  <meta property="og:description" content="UniScale compares one-handed gesture mappings for resizing virtual objects with gaze and pinch input in extended reality.">
+  <meta property="og:image" content="https://hcitech.org/research/2026/ISMAR/uniscale.png">
+  <meta property="og:image:width" content="1004">
+  <meta property="og:image:height" content="337">
+  <meta property="og:image:alt" content="UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction – research overview">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction">
+  <meta name="twitter:description" content="UniScale compares one-handed gesture mappings for resizing virtual objects with gaze and pinch input in extended reality.">
+  <meta name="twitter:image" content="https://hcitech.org/research/2026/ISMAR/uniscale.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://uniscale.hcitech.org/#article",
+  "url": "https://uniscale.hcitech.org/",
+  "headline": "UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction",
+  "name": "UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction",
+  "description": "UniScale compares one-handed gesture mappings for resizing virtual objects with gaze and pinch input in extended reality.",
+  "image": "https://hcitech.org/research/2026/ISMAR/uniscale.png",
+  "inLanguage": "en",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Kyoungwhan Mheen"
+    },
+    {
+      "@type": "Person",
+      "name": "Jinwook Kim"
+    },
+    {
+      "@type": "Person",
+      "name": "Sang Ho Yoon",
+      "@id": "https://sanghoy.com/#person",
+      "url": "https://sanghoy.com/",
+      "sameAs": "https://orcid.org/0000-0002-3780-5350"
+    }
+  ],
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "IEEE Transactions on Visualization and Computer Graphics"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://uniscale.hcitech.org/",
+    "publisher": {
+      "@type": "ResearchOrganization",
+      "@id": "https://hcitech.org/#lab",
+      "name": "HCI Tech Lab",
+      "url": "https://hcitech.org/"
+    }
+  },
+  "datePublished": "2026",
+  "sameAs": "https://doi.org/10.1109/tvcg.2026.3747456",
+  "video": {
+    "@type": "VideoObject",
+    "name": "UniScale: Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling (TVCG/ISMAR'26)",
+    "uploadDate": "2026-08-12T07:38:30-07:00",
+    "thumbnailUrl": "https://i.ytimg.com/vi/pJ6CNrm1zzk/hqdefault.jpg",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/pJ6CNrm1zzk",
+    "url": "https://www.youtube.com/watch?v=pJ6CNrm1zzk",
+    "author": {
+      "@type": "Organization",
+      "name": "HCI Tech Lab"
+    }
+  }
+}
+</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-
-  <meta name="description" content="">
-  <meta property="og:title" content="UniScale">
-  <meta property="og:description" content="">
-  <meta property="og:url" content="">
-  <meta property="og:image" content="">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:title" content="UniScale">
-  <meta name="twitter:description" content="">
-  <meta name="twitter:image" content="">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="keywords" content="">
-
-  <title>UniScale</title>
-  <!-- HCI Tech Lab · Google Analytics 4 -->
   <script>
     if (location.hostname === 'uniscale.hcitech.org') {
       const measurementId = 'G-L11CDKTS4E';
@@ -33,15 +99,14 @@
       document.head.appendChild(tag);
     }
   </script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
   <link rel="stylesheet" href="./css/index.css">
+
 </head>
 <body>
 
@@ -259,7 +324,8 @@
     </div>
   </section>
 
-  <footer class="footer">
+  <div role="navigation" aria-label="Related research" style="margin:1.5rem auto;text-align:center;line-height:1.8;padding:0 1rem"><a href="https://hcitech.org/publications">HCI Tech Lab publications</a> · <a href="https://arxiv.org/pdf/2609.00500">arXiv PDF</a> · <a href="https://doi.org/10.1109/tvcg.2026.3747456">DOI</a></div>
+<footer class="footer">
     <div class="container">
       <div class="columns is-centered">
         <div class="column is-8">
