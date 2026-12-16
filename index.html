@@ -201,15 +201,6 @@
           <figure class="abstract-figure">
             <img src="./src/abstract.png" alt="Bimanual scaling with the dominant hand occupied, compared with UniScale leaving the dominant hand free.">
           </figure>
-          <section id="study-summary" lang="en" aria-labelledby="study-question" style="max-width:50rem;margin:0 auto 2rem;padding:1.15rem clamp(1rem,3vw,1.6rem);border-left:4px solid #1765b9;background:#f1f6fc;color:#233c55;text-align:left;overflow-wrap:anywhere">
-            <h2 id="study-question" style="margin:0 0 .65rem;font-size:clamp(1.18rem,2vw,1.4rem);font-weight:700;line-height:1.3;letter-spacing:-.02em;color:#122a43">When should users release and reset their grip while resizing an object?</h2>
-            <p style="margin:0 0 .45rem;font-size:1rem;line-height:1.55;color:#233c55">Pausing to reset helped when hand motion directly controlled size. Continuous input worked better when the hand controlled the rate of change.</p>
-            <p style="margin:0;font-size:1rem;line-height:1.55;color:#344c64"><strong style="display:inline-block;vertical-align:.08em;margin-right:.35rem;padding:.08rem .4rem;border-radius:.24rem;background:#dce9f8;font-size:.78rem;color:#204c79">Study scope</strong> The experiment tested moving and resizing in sequence, so it leaves open how well they work at the same time.</p>
-            <div style="margin-top:.75rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1rem;font-size:.94rem;font-weight:600">
-              <a href="https://hcitech.org/videos/uniscale" style="display:inline-flex;align-items:center;gap:.5rem;background:#1357a3;color:#fff;text-decoration:none;border-radius:1.5rem;padding:.52rem 1rem;line-height:1.4"><span aria-hidden="true">▶</span> Watch the research video</a>
-              <a href="https://ieeexplore.ieee.org/abstract/document/11773354" style="color:#1c5397;text-decoration:underline;text-underline-offset:3px;padding:4px 0">Published paper</a>
-            </div>
-          </section>
           <h2 class="title is-3">Abstract</h2>
           <div class="content has-text-justified">
             <p class="placeholder-text">Object scaling serves as a fundamental spatial manipulation that enables complex and productive tasks in XR environments. This paper investigates unimanual scaling techniques for XR using gaze and hand interactions. We propose UniScale, a set of unimanual alternatives to the standard bimanual pinch, allowing users to scale objects while preserving hand availability for concurrent spatial manipulations. We design five distinct mapping strategies based on physical metaphors, exploring unimanual control that varies depth, angle, micro-gestures, and finger-distance input. We then compare these techniques against a standard bimanual baseline, in which users adjust the inter-hand distance via a bimanual pinch gesture. In a user study, we evaluate their effectiveness in a 3D object scaling task under both clutching and clutching-free conditions. The results indicate that while bimanual scaling relies on clutching for stable control, unimanual techniques excel in clutching-free conditions, significantly reducing physical hand movement. From the results, we derive valuable design implications for developing efficient 3D multimodal interactions in XR.</p>
@@ -245,41 +236,44 @@
   </section>
 
   <!-- Result -->
-  <section class="section hero is-light">
+  <section class="section hero is-light" id="result">
     <div class="container is-max-desktop">
       <div class="method-overview-block">
         <h2 class="title is-3 method-overview-title">Result</h2>
-        <div class="content method-overview-content">
-          <p class="placeholder-text">In a user study evaluating six scaling techniques under clutching and clutch-free conditions, bimanual scaling relied on clutching for stable control, while unimanual techniques excelled in clutch-free conditions and significantly reduced physical hand movement.</p>
-        </div>
-
-        <div class="method-carousel" id="result-carousel">
-          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous result">
-            <i class="fas fa-chevron-left"></i>
-          </button>
-
-          <div class="carousel-main">
-            <div class="carousel-viewport">
-              <div class="carousel-track">
-                <div class="carousel-slide is-active">
-                  <img src="./src/Result01.png" alt="UniScale Result 01" class="has-shadow">
-                </div>
-                <div class="carousel-slide">
-                  <img src="./src/Result02.png" alt="UniScale Result 02" class="has-shadow">
-                </div>
-              </div>
-            </div>
-            <div class="carousel-indicator">
-              <span class="carousel-counter"><span class="carousel-counter-current">1</span> / 2</span>
-            </div>
-          </div>
-
-          <button class="carousel-btn carousel-next" type="button" aria-label="Next result">
-            <i class="fas fa-chevron-right"></i>
-          </button>
-        </div>
       </div>
     </div>
+
+    <figure class="result-figure">
+      <div class="result-figure-frame">
+        <img
+          src="./src/result-figure.png"
+          srcset="./src/result-figure.png 1920w, ./src/result-figure@2x.png 3840w"
+          sizes="(max-width: 1200px) 100vw, 1200px"
+          width="1920"
+          height="1080"
+          alt="Result: preferred clutching style by control type and base modality."
+          loading="lazy"
+        >
+        <button type="button" class="result-figure-zoom" aria-haspopup="dialog" aria-controls="result-lightbox" aria-label="Enlarge result figure"></button>
+      </div>
+      <figcaption>Participants' feedback grouped by clutching style (continuous vs. discrete) and by base modality. In a user study evaluating six scaling techniques under clutching and clutch-free conditions, bimanual scaling relied on clutching for stable control, while unimanual techniques excelled in clutch-free conditions and significantly reduced physical hand movement.</figcaption>
+    </figure>
+
+    <dialog id="result-lightbox" class="result-lightbox" aria-label="Enlarged result figure">
+      <button type="button" class="result-lightbox-close" aria-label="Close">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <div class="result-lightbox-scroll">
+        <img
+          src="./src/result-figure.png"
+          srcset="./src/result-figure.png 1920w, ./src/result-figure@2x.png 3840w"
+          sizes="1400px"
+          width="1920"
+          height="1080"
+          alt="Result: preferred clutching style by control type and base modality."
+        >
+      </div>
+    </dialog>
   </section>
 
   <!-- Application Scenarios -->
@@ -357,39 +351,6 @@
   <script src="./js/method-overview.js"></script>
   <script>
     (function () {
-      document.querySelectorAll('.method-carousel').forEach(function (carousel) {
-        var slides = carousel.querySelectorAll('.carousel-slide');
-        var prevBtn = carousel.querySelector('.carousel-prev');
-        var nextBtn = carousel.querySelector('.carousel-next');
-        var counter = carousel.querySelector('.carousel-counter-current');
-        var current = 0;
-        var total = slides.length;
-
-        function showSlide(index) {
-          current = (index + total) % total;
-          slides.forEach(function (slide, i) {
-            slide.classList.toggle('is-active', i === current);
-          });
-          if (counter) counter.textContent = String(current + 1);
-        }
-
-        prevBtn.addEventListener('click', function () {
-          showSlide(current - 1);
-        });
-
-        nextBtn.addEventListener('click', function () {
-          showSlide(current + 1);
-        });
-
-        carousel.setAttribute('tabindex', '0');
-        carousel.addEventListener('keydown', function (e) {
-          if (e.key === 'ArrowLeft') showSlide(current - 1);
-          if (e.key === 'ArrowRight') showSlide(current + 1);
-        });
-      });
-    })();
-
-    (function () {
       var egg = document.querySelector('.uniscale-easter-egg');
       if (!egg) return;
 
@@ -405,6 +366,28 @@
 
       playScale();
       setInterval(playScale, INTERVAL_MS);
+    })();
+
+    (function () {
+      var openBtn = document.querySelector('.result-figure-zoom');
+      var dialog = document.getElementById('result-lightbox');
+      if (!openBtn || !dialog || typeof dialog.showModal !== 'function') return;
+
+      var closeBtn = dialog.querySelector('.result-lightbox-close');
+
+      openBtn.addEventListener('click', function () {
+        dialog.showModal();
+      });
+
+      closeBtn.addEventListener('click', function () {
+        dialog.close();
+      });
+
+      dialog.addEventListener('click', function (event) {
+        if (event.target === dialog || event.target.classList.contains('result-lightbox-scroll')) {
+          dialog.close();
+        }
+      });
     })();
 
     (function () {
